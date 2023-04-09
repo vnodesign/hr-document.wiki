@@ -1,0 +1,2 @@
+- [Group Facebook](https://www.facebook.com/groups/xomhr)
+- [HR Documentation](https://hr.penci.me)
